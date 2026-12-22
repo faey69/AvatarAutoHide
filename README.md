@@ -15,3 +15,7 @@ Run the [verification script](Verification/Assets/Editor/VerifyAutoHide.cs) in a
 1. Install the source in the disposable project and copy the verification script into its `Assets/Editor/` folder.
 2. Close that project and launch Unity with `-batchmode -projectPath "<disposable project path>" -executeMethod VerifyAutoHide.Run -logFile "<log path>"`. Omit `-quit` so the editor update checks can finish.
 3. Check for exit code 0 and `PASS AutoHide` in the log.
+
+## License
+
+Avatar Auto Hide is available under the [MIT License](LICENSE). Copyright © 2026 Faey.

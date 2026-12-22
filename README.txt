@@ -40,3 +40,8 @@ toggle in the Scene view. Use Edit Mode outside Prefab Mode.
 
 To uninstall, delete Assets/Faey/AvatarAutoHide. Use the eye icons to
 show any objects you previously hid.
+
+## License
+
+Copyright (c) 2026 Faey. MIT License.
+https://github.com/faey69/AvatarAutoHide/blob/main/LICENSE
